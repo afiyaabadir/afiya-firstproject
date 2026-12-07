@@ -1,21 +1,100 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Links</title>
-<link rel="stylesheet" href="../assets/animations.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>P5 - Links</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      padding: 28px 16px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      background: #111;
+      color: #f5f5f5;
+      font-family: Arial, sans-serif;
+    }
+    .card {
+      width: min(100%, 900px);
+      min-height: 210px;
+      display: flex;
+      align-items: center;
+      gap: 34px;
+      padding: 28px 34px;
+      background: #201d19;
+      border: 2px solid #45413a;
+      border-radius: 28px;
+    }
+    .code-icon {
+      width: 150px;
+      height: 150px;
+      flex: 0 0 150px;
+      display: grid;
+      place-items: center;
+      color: #e5a51d;
+      background: #3a2000;
+      border: 2px solid #563500;
+      border-radius: 28px;
+      font-size: 54px;
+      font-weight: bold;
+    }
+    .details { flex: 1; min-width: 0; }
+    h1 {
+      margin: 0 0 26px;
+      font-size: clamp(38px, 6vw, 54px);
+      line-height: 1;
+    }
+    .subtitle {
+      margin: 0;
+      color: #d0cec9;
+      font-size: clamp(25px, 4vw, 38px);
+      font-weight: bold;
+    }
+    .share {
+      align-self: flex-start;
+      margin: 18px 10px 0 0;
+      color: #f5f5f5;
+      font-size: 58px;
+      line-height: 1;
+      text-decoration: none;
+    }
+    .water-image {
+      display: block;
+      width: min(100%, 900px);
+      margin: 22px auto 0;
+      border-radius: 18px;
+    }
+    .email {
+      display: block;
+      width: fit-content;
+      margin: 22px auto;
+      color: #e5a51d;
+      font-size: 18px;
+    }
+    @media (max-width: 520px) {
+      .card { gap: 18px; padding: 20px 16px; min-height: 150px; }
+      .code-icon { width: 92px; height: 110px; flex-basis: 92px; font-size: 38px; border-radius: 20px; }
+      h1 { margin-bottom: 16px; }
+      .share { font-size: 42px; margin-right: 0; }
+    }
+  </style>
 </head>
 <body>
-<!-- Email Link -->
-<a href="mailto:mail@Kings.edu.et">Email Link</a>
-<br/><br/>
-<!-- Image Link -->
-<a href="P1.html">
-<div class="water" role="img" aria-label="Animated water waves">
-<div class="wave w1"></div><div class="wave w2"></div><div class="wave w3"></div>
-<span class="bubble"></span><span class="bubble"></span><span class="bubble"></span>
-</div>
-</a>
+  <main>
+    <section class="card" aria-label="P5 HTML link card">
+      <div class="code-icon" aria-hidden="true">&lt;/&gt;</div>
+      <div class="details">
+        <h1>P5</h1>
+        <p class="subtitle">Code · HTML</p>
+      </div>
+      <a class="share" href="P1.html" aria-label="Open P1 page" title="Open P1 page">↗</a>
+    </section>
+
+    <a class="email" href="mailto:mail@Kings.edu.et">Email Link</a>
+    <img class="water-image" src="Water.jpg" alt="Water image">
+  </main>
 </body>
 </html>
